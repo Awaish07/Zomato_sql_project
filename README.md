@@ -168,6 +168,8 @@ GROUP BY 1, 2
 WHERE rank =1
 
 ```
+![](https://github.com/Awaish07/Zomato_sql_project/blob/main/Screenshot%202026-12-27%20021851.png)
+
 
 ### 8. Customer Churn Analysis
 
