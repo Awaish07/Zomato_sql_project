@@ -98,6 +98,24 @@ GROUP BY 1, 2
 ORDER BY 1, 3 DESC
 
 
+-- Q.6 Top 5 Restaurants by Revenue:
+-- Identify the top 5 restaurants generating the highest total revenue.
+
+SELECT
+    r.restaurant_id,
+    r.restaurant_name,
+    SUM(o.total_amount) AS total_revenue
+
+FROM orders AS o
+JOIN restaurants AS r
+    ON o.restaurant_id = r.restaurant_id
+
+GROUP BY 1, 2
+ORDER BY total_revenue DESC
+LIMIT 5;
+
+	
+
 --Q7: Most popular Dish by city
 -- identify the most popular dish in each city based on the number of orders
 
