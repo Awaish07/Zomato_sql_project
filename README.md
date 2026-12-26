@@ -2,6 +2,8 @@
 
 ### Analyzing Food Delivery Data Using PostgreSQL
 
+![ERD](https://github.com/Awaish07/Zomato_sql_project/blob/main/Screenshot%202026-12-27%20021313.png)
+
 ## Project Overview
 
 This project focuses on analyzing Zomato's food delivery data using **SQL and PostgreSQL** to extract meaningful business insights.
